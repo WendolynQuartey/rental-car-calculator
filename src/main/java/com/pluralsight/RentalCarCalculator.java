@@ -22,6 +22,8 @@ public class RentalCarCalculator {
         System.out.print("\nWould you like to access to roadside assistance at $3.95 per day? (yes/no) ");
         String hasAssistance = scanner.nextLine();
 
+        System.out.print("\nHow old are you? ");
+        int renterAge = scanner.nextInt();
 
         scanner.close();
     }
