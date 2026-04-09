@@ -26,5 +26,26 @@ public class RentalCarCalculator {
         int renterAge = scanner.nextInt();
 
         scanner.close();
+
+        double totalRentalCost = 29.99;
+        totalRentalCost *= daysUsingRental;
+
+        if (renterAge < 25) {
+            totalRentalCost -= totalRentalCost * .30;
+        }
+        if (hasGPS.equalsIgnoreCase("yes")) {
+            totalRentalCost += 2.95 * daysUsingRental;
+        }
+
+        if (hasElectronicToll.equalsIgnoreCase("yes")) {
+            totalRentalCost += 3.95 * daysUsingRental;
+        }
+
+        if (hasAssistance.equalsIgnoreCase("yes")) {
+            totalRentalCost += 3.95 * daysUsingRental;
+        }
+
+        System.out.print("Your total cost is $");
+        System.out.format("%.2f", totalRentalCost);
     }
 }
